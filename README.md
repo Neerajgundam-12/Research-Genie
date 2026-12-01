@@ -304,10 +304,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Kunuguntla Rohitha**
-- GitHub: [@Rohitha-2025](https://github.com/Rohitha-2025)
-- LinkedIn: [Kunuguntla Rohitha](https://linkedin.com/in/kunuguntla-rohitha)
-- Email: rohithakumuguntla@gmail.com
+**Neeraj Gundam**
+- GitHub: [@Neerajgundam-12](https://github.com/Neerajgundam-12)
+- LinkedIn: [Neeraj Gundam](https://linkedin.com/in/neeraj-gundam)
+- Email: neerajgundam12@gmail.com
 
 ---
 
@@ -333,6 +333,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **⭐ Star this repo if you find it useful!**
 
-Made with ❤️ by Rohitha
+Made with ❤️ by Neeraj 
 
 </div>
